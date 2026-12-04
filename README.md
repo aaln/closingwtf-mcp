@@ -65,3 +65,7 @@ analyzed there. The report can be opened by anyone who has its link, and is remo
 [Terms of Service](https://closingwtf.com/legal/terms-of-service.pdf).
 
 Reports are general guidance drawn from your document, not legal or financial advice.
+
+## License
+
+The plugin and skill in this repository are released under the [MIT License](LICENSE). The closing.wtf service itself is covered by its Terms of Service.
