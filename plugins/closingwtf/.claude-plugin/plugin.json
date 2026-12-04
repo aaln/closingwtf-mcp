@@ -1,0 +1,8 @@
+{
+  "name": "closingwtf",
+  "version": "1.0.0",
+  "description": "Free mortgage document analysis from closing.wtf: reports on a Loan Estimate, Closing Disclosure or monthly mortgage statement, plus payment, points, extra-payment and refinance calculators.",
+  "author": { "name": "closing.wtf", "url": "https://closingwtf.com" },
+  "homepage": "https://closingwtf.com/agents",
+  "keywords": ["mortgage", "loan-estimate", "closing-disclosure", "home", "personal-finance", "mcp"]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "closingwtf",
+  "owner": {
+    "name": "closing.wtf",
+    "url": "https://closingwtf.com"
+  },
+  "metadata": {
+    "description": "closing.wtf for coding agents: free mortgage document analysis and calculators."
+  },
+  "plugins": [
+    {
+      "name": "closingwtf",
+      "source": "./plugins/closingwtf",
+      "description": "Free mortgage document analysis from closing.wtf: reports on a Loan Estimate, Closing Disclosure or monthly mortgage statement, plus payment, points, extra-payment and refinance calculators."
+    }
+  ]
+}

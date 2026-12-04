@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "closingwtf": {
+      "type": "http",
+      "url": "https://closingwtf.com/api/mcp"
+    }
+  }
+}
